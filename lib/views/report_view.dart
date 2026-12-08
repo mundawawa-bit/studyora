@@ -260,6 +260,7 @@ class _ReportViewState extends State<ReportView> {
                     int minutes = entry.value;
                     double hours = minutes / 60.0;
 
+
                     return BarChartGroupData(
                       x: index,
                       barRods: [
